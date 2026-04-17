@@ -27,3 +27,5 @@ INNER JOIN City AS c ON v.City_Id = c.City_Id
 INNER JOIN Team AS t ON Match.Match_Winner = t.Team_Id;
 """, conn)
 print(join_tables)
+
+csk_tables=pd.read_sql(""" SELECT * FROM Match Where Team_1='CSK';""" , conn)
